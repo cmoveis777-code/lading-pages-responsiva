@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <meta name="description" content="Cesar Móveis — móveis com design, conforto e qualidade para transformar sua casa." />
+  <title>Cesar Móveis — sua casa, do seu jeito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">Feito para viver bem <span>✳</span> Design, conforto e qualidade em cada detalhe</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Cesar Móveis, início">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 43 15v18L24 44 5 33V15L24 4Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 30V18h16v12M12 34h24M20 18v12m8-12v12M14 14h20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-copy"><strong>CESAR</strong><small>MÓVEIS</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a><a href="#catalogo">Produtos</a><a href="#sobre">Nossa essência</a>
+    </nav>
+    <a class="header-link" href="#catalogo">Encontre seu próximo favorito <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> CESAR MÓVEIS · DESIGN PARA VIVER</div>
+        <h1>Sua casa.<br><em>Seu jeito</em> de viver.</h1>
+        <p>Móveis que acolhem os seus momentos e dão forma à vida que você quer viver.</p>
+        <a class="button button-dark" href="#catalogo">Explore a coleção <span>↓</span></a>
+        <div class="hero-note"><span class="note-line"></span> Ambientes pensados para durar.</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Sala aconchegante com sofá e móveis em madeira">
+        <div class="image-caption"><span>01 — SALA DE ESTAR</span><span>Conforto que recebe.</span></div>
+        <div class="hero-stamp">CASA<br>COM<br><i>alma</i></div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+
+    <section class="promise" id="sobre">
+      <div class="promise-intro"><span class="eyebrow">A CASA É O COMEÇO</span><h2>Mais do que móveis.<br><em>Parte da sua história.</em></h2></div>
+      <p>Da primeira conversa ao último detalhe, acreditamos que cada ambiente merece peças feitas para acompanhar a vida real — com beleza, conforto e cuidado.</p>
+      <div class="promise-seal">C<br><span>✳</span><br>M</div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="catalog-heading">
+        <div><span class="eyebrow">ESCOLHAS QUE FICAM</span><h2>Encontre o seu <em>lugar.</em></h2></div>
+        <p>Ideias para cada canto da sua casa.<br>Inspire-se com a nossa coleção.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="category-list" role="group" aria-label="Filtrar produtos por categoria">
+          <button class="category active" data-category="Todos">Todos <span>08</span></button>
+          <button class="category" data-category="Sofás">Sofás</button>
+          <button class="category" data-category="Quartos">Quartos</button>
+          <button class="category" data-category="Sala de jantar">Sala de jantar</button>
+          <button class="category" data-category="Decoração">Decoração</button>
+        </div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar produto" aria-label="Buscar produto"></label>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>Nenhum produto encontrado. Tente outra busca.</div>
+      <div class="catalog-footer"><span>PEÇAS PARA VIVER JUNTO</span><span class="footer-star">✳</span><span>CESAR MÓVEIS</span></div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-mark">✳</div><span class="eyebrow">UM BOM LAR COMEÇA NOS DETALHES</span>
+      <h2>O melhor da sua casa<br><em>ainda está por vir.</em></h2>
+      <a href="#catalogo" class="button button-light">Descubra a coleção <span>↗</span></a>
+      <div class="closing-flower">✳</div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#inicio"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 43 15v18L24 44 5 33V15L24 4Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 30V18h16v12M12 34h24M20 18v12m8-12v12M14 14h20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-copy"><strong>CESAR</strong><small>MÓVEIS</small></span></a><span>Feito para viver bem.</span><span>© 2026 Cesar Móveis</span></footer>
+  <dialog id="product-dialog" class="product-dialog"><button class="dialog-close" aria-label="Fechar">×</button><div class="dialog-image"></div><div class="dialog-copy"><span class="eyebrow dialog-category"></span><h2 class="dialog-title"></h2><p class="dialog-description"></p><span class="dialog-price"></span><button class="button button-dark dialog-cta">Tenho interesse <span>↗</span></button></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
